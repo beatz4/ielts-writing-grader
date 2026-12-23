@@ -1,6 +1,3 @@
-# ielts-writing-grader
-Prepare to be fde engineer
-
 # IELTS Writing Task 2 Grader
 
 Grades IELTS Task 2 essays with the Claude API and returns
